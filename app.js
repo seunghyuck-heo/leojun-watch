@@ -4,7 +4,7 @@ const I18N = {
   en: {
     'meta.title': 'LEOJUN Watch — A New Face on Your Wrist',
     'meta.desc': 'Everyday life, health and fashion. Discover the premium watch face collection by LEOJUN.',
-    'nav.collection': 'Collection', 'nav.features': 'Features', 'nav.how': 'How to Install', 'nav.contact': 'Contact',
+    'nav.collection': 'Collection', 'nav.privacy': 'Privacy Guide', 'nav.how': 'How to Install', 'nav.contact': 'Contact',
     'header.download': 'Download Now',
     'lang.switch': '한국어로 보기',
     'hero.view': 'Explore Faces', 'hero.how': 'How to Install',
@@ -47,7 +47,7 @@ const I18N = {
   ko: {
     'meta.title': 'LEOJUN Watch — 당신의 손목 위, 새로운 얼굴',
     'meta.desc': '일상, 건강, 패션까지. LEOJUN이 만든 프리미엄 와치페이스 컬렉션을 만나보세요.',
-    'nav.collection': '컬렉션', 'nav.features': '특징', 'nav.how': '설치 방법', 'nav.contact': '문의',
+    'nav.collection': '컬렉션', 'nav.privacy': '개인정보 가이드', 'nav.how': '설치 방법', 'nav.contact': '문의',
     'header.download': '지금 다운로드',
     'lang.switch': 'View in English',
     'hero.view': '와치페이스 보기', 'hero.how': '설치 방법',
