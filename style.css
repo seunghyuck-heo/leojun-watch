@@ -198,7 +198,9 @@ section.how { padding-top: 0; }
 .footer__cols h4 { font-size: 14px; margin-bottom: 16px; }
 .footer__cols a { display: block; color: var(--muted); font-size: 14px; margin-bottom: 10px; }
 .footer__cols a:hover { color: #fff; }
-.footer__bottom { display: flex; justify-content: space-between; gap: 20px; padding: 24px 0 36px; border-top: 1px solid var(--line); font-size: 13px; color: #6c737b; }
+.footer__bottom { display: flex; justify-content: space-between; gap: 20px; padding: 24px 0 20px; border-top: 1px solid var(--line); font-size: 13px; color: #6c737b; }
+.footer__company { display: flex; flex-direction: column; gap: 2px; padding: 0 0 36px; font-style: normal; font-size: 12px; line-height: 1.7; color: #5a6168; }
+.footer__company strong { font-weight: 800; color: #80878e; letter-spacing: .04em; }
 
 /* 모달 */
 .modal { margin: auto; width: min(880px, 100% - 32px); border: 1px solid var(--line); border-radius: 28px; background: var(--bg-2); color: var(--text); padding: 0; }
